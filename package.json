@@ -1,0 +1,16 @@
+{
+  "name": "gerts",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Academic prototype for the Ghana Election Real-Time Transparency System (GERTS).",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:api\" \"npm run dev:web\"",
+    "dev:api": "npm run start:dev --prefix apps/api",
+    "dev:web": "npm run dev --prefix apps/web",
+    "build": "npm run build --prefix apps/api && npm run build --prefix apps/web",
+    "lint": "npm run lint --prefix apps/api && npm run lint --prefix apps/web"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

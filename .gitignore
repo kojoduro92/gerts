@@ -1,0 +1,12 @@
+node_modules
+dist
+.DS_Store
+coverage
+tmp
+.env
+.env.local
+apps/web/.next
+apps/web/node_modules
+apps/api/node_modules
+apps/api/dist
+apps/api/data/demo-state.json
